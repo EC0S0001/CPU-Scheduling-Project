@@ -61,7 +61,6 @@ public class Display extends JFrame {
         return header;
     }
 
-    // TWO-COLUMN MAIN CONTENT
     private JScrollPane createMainContent() {
         JPanel content = new JPanel(new GridLayout(1, 2, 18, 0));
         content.setBackground(bg);
@@ -91,7 +90,6 @@ public class Display extends JFrame {
         return scroll;
     }
 
-    // COMBINED SETUP PANEL
     private JPanel createSetupPanel() {
         JPanel p = makePanel();
         p.setLayout(new GridBagLayout());
